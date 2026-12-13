@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renovatie, Onderhoud & Vloeren | ZZP Vakman E.G BouwGLD</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Iconlar -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wood: '#8B5A2B',
+                        woodlight: '#A0522D',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+
+    <!-- Üst Bilgi & Dil Seçici (Header) -->
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            
+            <!-- Logo & Sertifika Rozeti -->
+            <div class="flex items-center space-x-3">
+                <a href="#" class="text-2xl font-black tracking-wider text-amber-500 flex items-center gap-2">
+                    <i class="fa-solid fa-hammer text-amber-600"></i> E.G BouwGLD
+                </a>
+                <span class="hidden sm:inline-block bg-green-800 text-green-200 text-xs px-2.5 py-1 rounded-full font-bold border border-green-600">
+                    <i class="fa-solid fa-shield-halved mr-1"></i> <span data-i18n="badge-vca-header">VCA Gecertificeerd</span>
+                </span>
+            </div>
+
+            <!-- Menü & Dil Switcher -->
+            <div class="flex items-center space-x-4">
+                <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#about" class="hover:text-amber-500 transition" data-i18n="nav-about">Over Mij</a>
+                    <a href="#services" class="hover:text-amber-500 transition" data-i18n="nav-services">Diensten</a>
+                    <a href="#why-us" class="hover:text-amber-500 transition" data-i18n="nav-why">Waarom Wij?</a>
+                    <a href="#faq" class="hover:text-amber-500 transition" data-i18n="nav-faq">FAQ</a>
+                </nav>
+
+                <!-- Dil Seçim Butonları -->
+                <div class="flex items-center bg-slate-800 p-1 rounded-lg border border-slate-700 text-xs font-bold">
+                    <button onclick="changeLanguage('nl')" id="btn-nl" class="px-2 py-1 rounded bg-amber-600 text-white transition">NL</button>
+                    <button onclick="changeLanguage('en')" id="btn-en" class="px-2 py-1 rounded text-gray-400 hover:text-white transition">EN</button>
+                    <button onclick="changeLanguage('tr')" id="btn-tr" class="px-2 py-1 rounded text-gray-400 hover:text-white transition">TR</button>
+                </div>
+
+                <!-- Mobil/Masaüstü CTA Butonu -->
+                <a href="#contact" class="bg-amber-600 hover:bg-amber-700 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-lg transition shadow" data-i18n="btn-quote">
+                    Offerte Aanvragen
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü (Ana Giriş) -->
+    <section class="relative bg-slate-800 text-white py-20 px-4 text-center border-b-4 border-amber-600">
+        <div class="max-w-4xl mx-auto space-y-6">
+            <h1 class="text-3xl md:text-5xl font-extrabold leading-tight" data-i18n="hero-title">
+                Kwalitatieve Renovatie, Onderhoud & Vloeren
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto" data-i18n="hero-desc">
+                Uw betrouwbare ZZP vakman in Nederland voor particulieren en bedrijven.
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-amber-600 hover:bg-amber-700 text-white text-lg font-bold px-8 py-3.5 rounded-lg transition shadow-lg" data-i18n="btn-hero-cta">
+                    Gratis Offerte Aanvragen
+                </a>
+                <a href="https://wa.me/31628208234" target="_blank" class="bg-green-600 hover:bg-green-700 text-white text-lg font-bold px-8 py-3.5 rounded-lg transition flex items-center justify-center gap-2 shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hakkımda Bölümü -->
+    <section id="about" class="py-16 px-4 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900 mb-4" data-i18n="about-title">Over Mij</h2>
+                <p class="text-gray-600 mb-4" data-i18n="about-text-1">
+                    Als zelfstandige professionals (ZZP) lever wij hoogwaardige diensten op het gebied van renovatie, parketvloeren, onderhoud en schilderwerk. Met jarenlange ervaring garanderen wij precisie en duurzaamheid in elk project.
+                </p>
+                <p class="text-gray-600 mb-6" data-i18n="about-text-2">
+                    Veiligheid en professionaliteit staan voorop: wij zijn VCA-basis gecertificeerd en beschikken over een bedrijfsaansprakelijkheidsverzekering (AVB).
+                </p>
+                
+                <!-- Sertifika Rozetleri -->
+                <div class="flex flex-wrap gap-4">
+                    <div class="bg-amber-50 border border-amber-200 p-4 rounded-lg flex items-center gap-3">
+                        <i class="fa-solid fa-certificate text-2xl text-amber-600"></i>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-900" data-i18n="badge-vca-title">VCA-Basis</h4>
+                            <p class="text-xs text-gray-500" data-i18n="badge-vca">Gecertificeerde Veiligheid</p>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 border border-blue-200 p-4 rounded-lg flex items-center gap-3">
+                        <i class="fa-solid fa-file-shield text-2xl text-blue-600"></i>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-900" data-i18n="badge-avb-title">AVB Verzekerd</h4>
+                            <p class="text-xs text-gray-500" data-i18n="badge-avb">Aansprakelijkheid Gedekt</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="h-80 rounded-2xl overflow-hidden shadow-md flex items-center justify-center" style="background-color:#f0f4f8;">
+                <img src="logo.jpg" alt="E.G BouwGLD logo" class="h-full w-full object-contain">
+            </div>
+        </div>
+    </section>
+
+    <!-- Hizmetler (Diensten) -->
+    <section id="services" class="bg-gray-100 py-16 px-4">
+        <div class="max-w-6xl mx-auto space-y-16">
+            <h2 class="text-3xl font-bold text-center text-slate-900" data-i18n="services-title">Onze Diensten</h2>
+
+            <!-- BÖLÜM 1: TADİLAT & BAKIM -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                <div class="flex items-center gap-3 mb-8 border-b pb-4 border-gray-200">
+                    <i class="fa-solid fa-screwdriver-wrench text-amber-600 text-3xl"></i>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900" data-i18n="sec-renov-title">Renovatie & Onderhoud</h3>
+                        <p class="text-xs text-gray-500" data-i18n="sec-renov-sub">Verbouwingen, reparaties, montage en onderhoudswerkzaamheden</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 1. Boya & Badana -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 space-y-4">
+                        <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Schilderwerk" class="h-48 w-full object-cover rounded-lg shadow-sm">
+                        <h4 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-paint-roller text-amber-600"></i> <span data-i18n="cat-paint-title">Schilderwerk & Wandafwerking</span>
+                        </h4>
+                        <ul class="text-xs text-gray-600 space-y-2">
+                            <li><strong data-i18n="p-1-t">Binnenschilderwerk:</strong> <span data-i18n="p-1-d">Strakke en duurzame wandafwerking voor woningen en kantoren.</span></li>
+                            <li><strong data-i18n="p-2-t">Plafond Schilderen & Bijwerken:</strong> <span data-i18n="p-2-d">Vernieuwen van vergeelde plafonds en plaatselijk herstel.</span></li>
+                            <li><strong data-i18n="p-3-t">Oppervlaktevoorbereiding & Schuren:</strong> <span data-i18n="p-3-d">Egaliseren van scheuren, gaten en oneffenheden met stucwerk voor een glad resultaat.</span></li>
+                            <li><strong data-i18n="p-4-t">Afplakken & Bescherming:</strong> <span data-i18n="p-4-d">Volledige afdekking van meubels en vloeren met beschermfolie en tape.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- 2. Tesisat & Banyo Bakım -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 space-y-4">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Badkamer" class="h-48 w-full object-cover rounded-lg shadow-sm">
+                        <h4 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-faucet-drip text-amber-600"></i> <span data-i18n="cat-plumb-title">Badkamer & Keuken Onderhoud</span>
+                        </h4>
+                        <ul class="text-xs text-gray-600 space-y-2">
+                            <li><strong data-i18n="pl-1-t">Kraan & Mengkraan Vervanging:</strong> <span data-i18n="pl-1-d">Vervangen van kranen, binnenwerk of montage van nieuwe mengkranen.</span></li>
+                            <li><strong data-i18n="pl-2-t">Kitwerk Vernieuwen:</strong> <span data-i18n="pl-2-d">Oude kitranden bij wastafel, aanrecht, douche en bad vervangen door schimmelwerende kit.</span></li>
+                            <li><strong data-i18n="pl-3-t">Voegwerk Herstellen:</strong> <span data-i18n="pl-3-d">Uitslijpen en opnieuw voegen van beschadigde of verkleurde tegelvoegen.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- 3. Kapı, Pencere & Montaj -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 space-y-4">
+                        <img src="a_2.jpg" alt="Deuren & Ramen Reparatie" class="h-48 w-full object-cover object-center rounded-lg shadow-sm">
+                        <h4 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-door-open text-amber-600"></i> <span data-i18n="cat-door-title">Deuren, Ramen & Montage</span>
+                        </h4>
+                        <ul class="text-xs text-gray-600 space-y-2">
+                            <li><strong data-i18n="d-1-t">Deurklinken & Slot Vervanging:</strong> <span data-i18n="d-1-d">Vervangen van deurbeslag, sloten en cilinders voor binnen- en buitendeuren.</span></li>
+                            <li><strong data-i18n="d-2-t">Raamrubbers & Isolatie:</strong> <span data-i18n="d-2-d">Vervangen van versleten tochtstrips en isolatierubbers bij ramen en deuren.</span></li>
+                            <li><strong data-i18n="d-3-t">Wandmontage Services:</strong> <span data-i18n="d-3-d">Stevige montage van TV-beugels, spiegels, schilderijen, gordijnrails en wandplanken.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BÖLÜM 2: ZEMİN & SÜPÜRGELİK UYGULAMALARI -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                <div class="flex items-center gap-3 mb-8 border-b pb-4 border-gray-200">
+                    <i class="fa-solid fa-layer-group text-amber-600 text-3xl"></i>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900" data-i18n="sec-floor-title">Vloeren & Plinten</h3>
+                        <p class="text-xs text-gray-500" data-i18n="sec-floor-sub">Laminaat, parket, plinten en tapijt</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-5 rounded-xl border border-gray-200 space-y-3">
+                        <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=500&q=80" alt="Laminat" class="h-40 w-full object-cover rounded-lg shadow-sm">
+                        <h4 class="font-bold text-sm text-slate-900" data-i18n="fl-1-title">Laminaat & Parket Leggen</h4>
+                        <p class="text-xs text-gray-600" data-i18n="fl-1-desc">Professioneel leggen van laminaat en herstel van beschadigde vloerdelen.</p>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-xl border border-gray-200 space-y-3">
+                        <img src="https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=500&q=80" alt="Plinten" class="h-40 w-full object-cover rounded-lg shadow-sm">
+                        <h4 class="font-bold text-sm text-slate-900" data-i18n="fl-2-title">Plinten Montage & Vernieuwen</h4>
+                        <p class="text-xs text-gray-600" data-i18n="fl-2-desc">Strak zagen, verlijmen en afkitten van houten, MDF en PVC plinten.</p>
+                    </div>
+                    <!-- 3. Tapijt -->
+                    <div class="bg-gray-50 p-5 rounded-xl border border-gray-200 space-y-3">
+                        <img src="carpetvloer.jpg" alt="Tapijt" class="h-40 w-full object-cover rounded-lg shadow-sm">
+                        <h4 class="font-bold text-sm text-slate-900" data-i18n="fl-3-title">Tapijt Leggen</h4>
+                        <p class="text-xs text-gray-600" data-i18n="fl-3-desc">Op maat snijden en leggen van tapijt voor woning en kantoor.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Neden Ben? -->
+    <section id="why-us" class="py-16 px-4 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center text-slate-900 mb-12" data-i18n="why-title">Waarom Kiezen Voor Ons?</h2>
+        
+        <div class="grid md:grid-cols-3 gap-8 text-center">
+            <div class="p-6 bg-white rounded-xl border border-gray-100 shadow-sm">
+                <div class="text-amber-600 text-4xl mb-3"><i class="fa-solid fa-shield-virus"></i></div>
+                <h3 class="font-bold text-lg mb-2" data-i18n="why-1-title">VCA Veiligheid</h3>
+                <p class="text-sm text-gray-600" data-i18n="why-1-desc">Werken volgens de strengste Nederlandse veiligheidsnormen op de bouwplaats.</p>
+            </div>
+            <div class="p-6 bg-white rounded-xl border border-gray-100 shadow-sm">
+                <div class="text-amber-600 text-4xl mb-3"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                <h3 class="font-bold text-lg mb-2" data-i18n="why-2-title">Transparante Offerte</h3>
+                <p class="text-sm text-gray-600" data-i18n="why-2-desc">Geen verborgen kosten achteraf. Duidelijke afspraken over prijs en planning.</p>
+            </div>
+            <div class="p-6 bg-white rounded-xl border border-gray-100 shadow-sm">
+                <div class="text-amber-600 text-4xl mb-3"><i class="fa-solid fa-comments"></i></div>
+                <h3 class="font-bold text-lg mb-2" data-i18n="why-3-title">Meertalige Communicatie</h3>
+                <p class="text-sm text-gray-600" data-i18n="why-3-desc">Geen taalbarrière. Communicatie direct in het Nederlands, Engels of Turks.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SSS (FAQ) -->
+    <section id="faq" class="py-16 px-4 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center text-slate-900 mb-10" data-i18n="faq-title">Veelgestelde Vragen</h2>
+        
+        <div class="space-y-4">
+            <div class="bg-white p-5 rounded-lg border border-gray-200">
+                <h4 class="font-bold text-slate-900 mb-2" data-i18n="faq-1-q">Hoe vraag ik een gratis offerte aan?</h4>
+                <p class="text-sm text-gray-600" data-i18n="faq-1-a">U kunt het contactformulier invullen of ons direct een bericht sturen via WhatsApp.</p>
+            </div>
+            <div class="bg-white p-5 rounded-lg border border-gray-200">
+                <h4 class="font-bold text-slate-900 mb-2" data-i18n="faq-2-q">Biedt u garantie op het werk?</h4>
+                <p class="text-sm text-gray-600" data-i18n="faq-2-a">Ja, op al onze werkzaamheden bieden wij standaard schriftelijke garantie.</p>
+            </div>
+            <div class="bg-white p-5 rounded-lg border border-gray-200">
+                <h4 class="font-bold text-slate-900 mb-2" data-i18n="faq-3-q">In welke regio's bent u actief?</h4>
+                <p class="text-sm text-gray-600" data-i18n="faq-3-a">Wij zijn werkzaam in heel Nederland, met name in de regio Randstad en Gelderland.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Formu (Tek Dosya Teşekkür Ekranlı Netlify Forms) -->
+    <section id="contact" class="bg-slate-900 text-white py-16 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 text-amber-500" data-i18n="contact-title">Neem Contact Op</h2>
+                <p class="text-gray-300 mb-8" data-i18n="contact-desc">Heeft u een vraag of wilt u direct een prijsopgave? Vul het formulier in.</p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4 text-gray-300">
+                        <i class="fa-solid fa-phone text-amber-500 text-xl w-6"></i>
+                        <span>+31 6 28208234</span>
+                    </div>
+                    <div class="flex items-center space-x-4 text-gray-300">
+                        <i class="fa-solid fa-envelope text-amber-500 text-xl w-6"></i>
+                        <span>info@bouwgld.nl</span>
+                    </div>
+                    <div class="flex items-center space-x-4 text-gray-300">
+                        <i class="fa-solid fa-clock text-amber-500 text-xl w-6"></i>
+                        <span data-i18n="contact-hours">Ma - Za: 08:00 - 18:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Kartı -->
+            <div class="bg-white text-gray-800 p-8 rounded-xl shadow-lg">
+                <form id="contact-form" name="contact" method="POST" data-netlify="true" class="space-y-4">
+                    <input type="hidden" name="form-name" value="contact" />
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-name">Naam</label>
+                        <input type="text" name="name" required class="w-full border border-gray-300 p-3 rounded-lg focus:outline-amber-600 text-sm" placeholder="Uw Naam">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-email">E-mail / Telefoon</label>
+                        <input type="text" name="email_or_phone" required class="w-full border border-gray-300 p-3 rounded-lg focus:outline-amber-600 text-sm" placeholder="bijv. info@gmail.com of 0612345678">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-msg">Bericht / Werkzaamheden</label>
+                        <textarea name="message" required class="w-full border border-gray-300 p-3 rounded-lg h-28 focus:outline-amber-600 text-sm" placeholder="Beschrijf uw project..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3.5 rounded-lg transition" data-i18n="form-btn">
+                        Verstuur Aanvraag
+                    </button>
+                    <div id="form-error" class="hidden p-4 rounded-lg text-sm font-medium bg-red-50 text-red-800 border border-red-200"></div>
+                </form>
+
+                <!-- Form Gönderildikten Sonra Açılan Teşekkür Ekranı -->
+                <div id="thank-you-box" class="hidden text-center py-8 space-y-5">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-green-100 text-green-600 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h3 class="text-2xl font-extrabold text-slate-900" data-i18n="ty-title">Bedankt voor uw aanvraag!</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed max-w-md mx-auto" data-i18n="ty-desc">
+                        Uw bericht is succesvol verzonden. Wij nemen zo snel mogelijk contact met u op.
+                    </p>
+                    <div class="pt-2">
+                        <button type="button" onclick="resetContactView()" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-6 py-3 rounded-lg transition" data-i18n="ty-btn">
+                            Nieuw bericht sturen
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-gray-500 py-6 text-center text-xs">
+        <p>&copy; 2026 E.G BouwGLD | KVK: Registered ZZP Vakman | VCA-Basis</p>
+    </footer>
+
+    <!-- Dil Değiştirme JavaScript Motoru -->
+    <script>
+        const translations = {
+            nl: {
+                "nav-about": "Over Mij",
+                "nav-services": "Diensten",
+                "nav-why": "Waarom Wij?",
+                "nav-faq": "FAQ",
+                "btn-quote": "Offerte Aanvragen",
+                "badge-vca-header": "VCA Gecertificeerd",
+                "hero-title": "Kwalitatieve Renovatie, Onderhoud & Vloeren",
+                "hero-desc": "Uw betrouwbare ZZP vakman in Nederland voor particulieren en bedrijven.",
+                "btn-hero-cta": "Gratis Offerte Aanvragen",
+                "about-title": "Over Mij",
+                "about-text-1": "Als zelfstandige professional (ZZP) lever ik hoogwaardige diensten op het gebied van renovatie, parketvloeren, onderhoud en schilderwerk. Met jarenlange ervaring garanderen wij precisie en duurzaamheid.",
+                "about-text-2": "Veiligheid en professionaliteit staan voorop: ik ben VCA-basis gecertificeerd en beschik over een bedrijfsaansprakelijkheidsverzekering (AVB).",
+                "badge-vca-title": "VCA-Basis",
+                "badge-vca": "Gecertificeerde Veiligheid",
+                "badge-avb-title": "AVB Verzekerd",
+                "badge-avb": "Aansprakelijkheid Gedekt",
+                "img-placeholder": "Werkfoto / Profiel",
+                "services-title": "Onze Diensten",
+                "sec-renov-title": "Renovatie & Onderhoud",
+                "sec-renov-sub": "Verbouwingen, reparaties, montage en onderhoudswerkzaamheden",
+                "cat-paint-title": "Schilderwerk & Wandafwerking",
+                "p-1-t": "Binnenschilderwerk:", "p-1-d": "Strakke en duurzame wandafwerking voor woningen en kantoren.",
+                "p-2-t": "Plafond Schilderen & Bijwerken:", "p-2-d": "Vernieuwen van vergeelde plafonds en plaatselijk herstel.",
+                "p-3-t": "Oppervlaktevoorbereiding & Schuren:", "p-3-d": "Egaliseren van scheuren, gaten en oneffenheden met stucwerk voor een glad resultaat.",
+                "p-4-t": "Afplakken & Bescherming:", "p-4-d": "Volledige afdekking van meubels en vloeren met beschermfolie en tape.",
+                "cat-plumb-title": "Badkamer & Keuken Onderhoud",
+                "pl-1-t": "Kraan & Mengkraan Vervanging:", "pl-1-d": "Vervangen van kranen, binnenwerk of montage van nieuwe mengkranen.",
+                "pl-2-t": "Kitwerk Vernieuwen:", "pl-2-d": "Oude kitranden bij wastafel, aanrecht, douche en bad vervangen door schimmelwerende kit.",
+                "pl-3-t": "Voegwerk Herstellen:", "pl-3-d": "Uitslijpen en opnieuw voegen van beschadigde of verkleurde tegelvoegen.",
+                "cat-door-title": "Deuren, Ramen & Montage",
+                "d-1-t": "Deurklinken & Slot Vervanging:", "d-1-d": "Vervangen van deurbeslag, sloten en cilinders voor binnen- en buitendeuren.",
+                "d-2-t": "Raamrubbers & Isolatie:", "d-2-d": "Vervangen van versleten tochtstrips en isolatierubbers bij ramen en deuren.",
+                "d-3-t": "Wandmontage Services:", "d-3-d": "Stevige montage van TV-beugels, spiegels, schilderijen, gordijnrails en wandplanken.",
+                "sec-floor-title": "Vloeren & Plinten",
+                "sec-floor-sub": "Laminaat, parket, plinten en tapijt",
+                "fl-1-title": "Laminaat & Parket Leggen", "fl-1-desc": "Professioneel leggen van laminaat en herstel van beschadigde vloerdelen.",
+                "fl-2-title": "Plinten Montage & Vernieuwen", "fl-2-desc": "Strak zagen, verlijmen en afkitten van houten, MDF en PVC plinten.",
+                "fl-3-title": "Tapijt Leggen", "fl-3-desc": "Op maat snijden en leggen van tapijt voor woning en kantoor.",
+                "why-title": "Waarom Kiezen Voor Ons?",
+                "why-1-title": "VCA Veiligheid", "why-1-desc": "Werken volgens de strengste Nederlandse veiligheidsnormen op de bouwplaats.",
+                "why-2-title": "Transparante Offerte", "why-2-desc": "Geen verborgen kosten achteraf. Duidelijke afspraken over prijs en planning.",
+                "why-3-title": "Meertalige Communicatie", "why-3-desc": "Geen taalbarrière. Communicatie direct in het Nederlands, Engels of Turks.",
+                "faq-title": "Veelgestelde Vragen",
+                "faq-1-q": "Hoe vraag ik een gratis offerte aan?", "faq-1-a": "U kunt het contactformulier invullen of ons direct een bericht sturen via WhatsApp.",
+                "faq-2-q": "Biedt u garantie op het werk?", "faq-2-a": "Ja, op al onze werkzaamheden bieden wij standaard schriftelijke garantie.",
+                "faq-3-q": "In welke regio's bent u actief?", "faq-3-a": "Wij zijn werkzaam in heel Nederland, met name in de regio Randstad en Gelderland.",
+                "contact-title": "Neem Contact Op", "contact-desc": "Heeft u een vraag of wilt u direct een prijsopgave? Vul het formulier in.",
+                "contact-hours": "Ma - Za: 08:00 - 18:00",
+                "form-name": "Naam", "form-email": "E-mail / Telefoon", "form-msg": "Bericht / Werkzaamheden", "form-btn": "Verstuur Aanvraag",
+                "ty-title": "Bedankt voor uw aanvraag!",
+                "ty-desc": "Uw bericht is succesvol verzonden. Wij nemen zo snel mogelijk contact met u op.",
+                "ty-btn": "Nieuw bericht sturen"
+            },
+            en: {
+                "nav-about": "About Me", "nav-services": "Services", "nav-why": "Why Us?", "nav-faq": "FAQ", "btn-quote": "Request Quote",
+                "badge-vca-header": "VCA Certified",
+                "hero-title": "Quality Renovation, Maintenance & Flooring",
+                "hero-desc": "Your reliable ZZP craftsman in the Netherlands for residential and commercial projects.",
+                "btn-hero-cta": "Get Free Quote",
+                "about-title": "About Me",
+                "about-text-1": "As an independent professional (ZZP), I deliver high-quality renovation, flooring, maintenance, and painting services.",
+                "about-text-2": "Safety first: VCA certified and fully insured (AVB liability insurance).",
+                "badge-vca-title": "VCA Basic", "badge-vca": "Certified Safety", "badge-avb-title": "AVB Insured", "badge-avb": "Liability Covered",
+                "img-placeholder": "Work Photo / Profile", "services-title": "Our Services",
+                "sec-renov-title": "Renovation & Maintenance", "sec-renov-sub": "Renovations, repairs, mounting and maintenance work",
+                "cat-paint-title": "Painting Services",
+                "p-1-t": "Interior Painting:", "p-1-d": "Smooth, high-quality, long-lasting wall coatings for homes and offices.",
+                "p-2-t": "Ceiling Painting & Touch-ups:", "p-2-d": "Restoration of yellowed ceilings and localized paint touch-ups.",
+                "p-3-t": "Surface Prep & Sanding:", "p-3-d": "Repairing cracks, nail holes, and uneven surfaces with plaster for a smooth finish.",
+                "p-4-t": "Masking & Protection:", "p-4-d": "Full covering and taping of furniture and floors to prevent damage.",
+                "cat-plumb-title": "Bathroom & Kitchen Maintenance",
+                "pl-1-t": "Faucet & Mixer Replacement:", "pl-1-d": "Fixing dripping taps, replacing cartridges, or installing brand new mixers.",
+                "pl-2-t": "Silicone Re-sealing:", "pl-2-d": "Scraping off old moldy sealant and applying new anti-bacterial silicone around sinks, counters, and showers.",
+                "pl-3-t": "Grout Renewal:", "pl-3-d": "Removing cracked or discolored tile grout and applying fresh grout filling.",
+                "cat-door-title": "Doors, Windows & Mounting Services",
+                "d-1-t": "Handles & Lock Replacement:", "d-1-d": "Replacing door handles, latch mechanisms, and cylinder lock cores.",
+                "d-2-t": "Window Weatherstripping:", "d-2-d": "Replacing worn-out draft seals on PVC and wooden windows and doors.",
+                "d-3-t": "Wall Mounting Services:", "d-3-d": "Secure installation of TV mounts, mirrors, pictures, curtain rods, and shelving units.",
+                "sec-floor-title": "Flooring & Skirting Board Applications", "sec-floor-sub": "Laminate, parquet, baseboards, and carpet",
+                "fl-1-title": "Laminate Flooring & Strip Installation", "fl-1-desc": "Practical laminate flooring installation and damaged plank repairs for your rooms.",
+                "fl-2-title": "Baseboard Installation & Renewal", "fl-2-desc": "Precise cutting, gluing, and sealing of wooden, MDF, and PVC skirting boards.",
+                "fl-3-title": "Carpet Installation", "fl-3-desc": "Custom carpet fitting and laying for home and office.",
+                "why-title": "Why Choose Us?", "why-1-title": "VCA Safety Standard", "why-1-desc": "Working according to strict Dutch site safety regulations.",
+                "why-2-title": "Transparent Pricing", "why-2-desc": "No hidden fees. Clear agreements on total cost and timeline.",
+                "why-3-title": "Multilingual Support", "why-3-desc": "No language barrier. Direct communication in Dutch, English, or Turkish.",
+                "faq-title": "Frequently Asked Questions", "faq-1-q": "How do I request a free quote?", "faq-1-a": "Fill out the contact form or send photos directly via WhatsApp.",
+                "faq-2-q": "Do you offer a warranty?", "faq-2-a": "Yes, we provide standard written warranty on all completed work.",
+                "faq-3-q": "Which regions do you cover?", "faq-3-a": "We cover all of the Netherlands, primarily Randstad and Gelderland.",
+                "contact-title": "Get in Touch", "contact-desc": "Have a question or need a quote? Fill out the form below.",
+                "contact-hours": "Mon - Sat: 08:00 - 18:00",
+                "form-name": "Name", "form-email": "E-mail / Phone", "form-msg": "Message / Project Details", "form-btn": "Submit Request",
+                "ty-title": "Thank you for your request!",
+                "ty-desc": "Your message has been sent successfully. We will contact you as soon as possible.",
+                "ty-btn": "Send another message"
+            },
+            tr: {
+                "nav-about": "Hakkımda", "nav-services": "Hizmetler", "nav-why": "Neden Ben?", "nav-faq": "SSS", "btn-quote": "Teklif Al",
+                "badge-vca-header": "VCA Sertifikalı",
+                "hero-title": "Kaliteli Tadilat, Bakım & Zemin Hizmetleri",
+                "hero-desc": "Hollanda'da ev sahipleri ve işletmeler için güvenilir ZZP ustası.",
+                "btn-hero-cta": "Ücretsiz Teklif Al",
+                "about-title": "Hakkımda",
+                "about-text-1": "Serbest çalışan bir usta (ZZP) olarak tadilat, parke döşeme, bakım ve boya işlerinde yüksek kaliteli hizmet veriyorum.",
+                "about-text-2": "Güvenlik önceliğimdir: VCA-basis güvenlik sertifikasına ve mesleki sorumluluk sigortasına (AVB) sahibim.",
+                "badge-vca-title": "VCA Sertifikalı", "badge-vca": "Sertifikalı Güvenlik", "badge-avb-title": "AVB Sigortalı", "badge-avb": "Sigorta Garantili",
+                "img-placeholder": "İş / Profil Fotoğrafı", "services-title": "Hizmetlerim",
+                "sec-renov-title": "Tadilat & Bakım", "sec-renov-sub": "Tadilat, tamirat, montaj ve bakım hizmetleri",
+                "cat-paint-title": "Boya & Badana Hizmetleri",
+                "p-1-t": "İç Cephe Boyama:", "p-1-d": "Ev ve ofisleriniz için pürüzsüz, kaliteli ve uzun ömürlü duvar boya uygulamaları.",
+                "p-2-t": "Tavan Boyama & Rötuş:", "p-2-d": "Sararan veya yıpranan tavanların yenilenmesi ve lokal boya tamiratları.",
+                "p-3-t": "Yüzey Hazırlığı & Zımpara:", "p-3-d": "Düzgün bir görünüm için duvardaki çatlak, çivi deliği ve pürüzlerin alçı ile düzeltilmesi.",
+                "p-4-t": "Maskeleme & Koruma:", "p-4-d": "Eşyalarınızın ve zeminlerinizin zarar görmemesi için eksiksiz koruma örtüsü ve bantlama.",
+                "cat-plumb-title": "Banyo & Mutfak Bakımı",
+                "pl-1-t": "Musluk ve Batarya Değişimi:", "pl-1-d": "Damlatan musluklarda iç contayı değiştirmek veya komple yeni batarya monte etmek.",
+                "pl-2-t": "Silikon Çekme en Yenileme:", "pl-2-d": "Lavabo, tezgah, duşakabin en küvet kenarlarındaki kararmış eskisini kazıyıp antibakteriyel yeni silikon çekmek.",
+                "pl-3-t": "Derz Dolgusu Yenileme:", "pl-3-d": "Fayans aralarında dökülen veya kararan derzleri kazıyıp yeni derz dolgusu uygulamak.",
+                "cat-door-title": "Kapı, Pencere & Montaj Hizmetleri",
+                "d-1-t": "Kapı Kolları & Kilit Değişimi:", "d-1-d": "Oda en dış kapı kollarının, kilit mekanizmalarının en çelik kapı göbeklerinin değişimi.",
+                "d-2-t": "Pencere Fitili & Yalıtım:", "d-2-d": "Soğuk en rüzgar geçiren PVC/ahşap pencere en kapı fitillerinin yenilenmesi.",
+                "d-3-t": "Duvar Montaj Hizmetleri:", "d-3-d": "TV ünitesi, tablo, ayna, perde kornişi en raf sistemlerinin sağlam bir şekilde monte edilmesi.",
+                "sec-floor-title": "Zemin & Süpürgelik Uygulamaları", "sec-floor-sub": "Laminat, parket, süpürgelik en tapijt",
+                "fl-1-title": "Laminaat Parke & Çıta Döşeme", "fl-1-desc": "Odalarınız için pratik laminat parke montajı en hasarlı parke tamiratı.",
+                "fl-2-title": "Süpürgelik Montajı & Yenileme", "fl-2-desc": "Ahşap, MDF en PVC süpürgeliklerin düzgün kesimi, yapıştırılması en mastik çekilmesi.",
+                "fl-3-title": "Tapijt Döşeme", "fl-3-desc": "Ev en ofisler için ölçüye özel tapijt kesimi en döşeme uygulamaları.",
+                "why-title": "Neden Beni Tercih Etmelisiniz?", "why-1-title": "VCA Güvenlik Standartı", "why-1-desc": "Hollanda'nin resmi şantiye güvenlik kurallarına tam uyum.",
+                "why-2-title": "Şeffaf Fiyatlandırma", "why-2-desc": "Gizli maliyetler yok. Fiyat en süre konusunda net anlaşmalar.",
+                "why-3-title": "Çok Dilli İletişim", "why-3-desc": "Dil engeli yok. Felemenkçe, İngilizce en Türkçe doğrudan iletişim.",
+                "faq-title": "Sıkça Sorulan Sorular", "faq-1-q": "Ücretsiz teklif nasıl alabilirim?", "faq-1-a": "Formu doldurabilir en WhatsApp üzerinden doğrudan fotoğraf gönderebilirsiniz.",
+                "faq-2-q": "Yapılan işe garanti veriyor musunuz?", "faq-2-a": "Evet, yaptığım tüm işlerde standart yazılı garanti veriyorum.",
+                "faq-3-q": "Hangi bölgelerde hizmet veriyorsunuz?", "faq-3-a": "Tüm Hollanda genelinde, özellikle Randstad en Gelderland bölgelerinde çalışıyorum.",
+                "contact-title": "İletişime Geçin", "contact-desc": "Sorunuz mu var yoksa teklif mi istiyorsunuz? Formu doldurun.",
+                "contact-hours": "Pzt - Cmt: 08:00 - 18:00",
+                "form-name": "Adınız Soyadınız", "form-email": "E-posta / Telefon", "form-msg": "Mesajınız / Yapılacak İş", "form-btn": "Teklif İste",
+                "ty-title": "Talebiniz için teşekkür ederiz!",
+                "ty-desc": "Mesajınız başarıyla gönderildi. En kısa sürede sizinle iletişime geçeceğiz.",
+                "ty-btn": "Yeni mesaj gönder"
+            }
+        };
+
+        function changeLanguage(lang) {
+            ['nl', 'en', 'tr'].forEach(l => {
+                const btn = document.getElementById(`btn-${l}`);
+                if (l === lang) {
+                    btn.className = "px-2 py-1 rounded bg-amber-600 text-white transition";
+                } else {
+                    btn.className = "px-2 py-1 rounded text-gray-400 hover:text-white transition";
+                }
+            });
+
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+
+            document.documentElement.lang = lang;
+        }
+    </script>
+
+    <!-- Netlify Form Gönderim & Tek Dosya Teşekkür Ekranı Scripti -->
+    <script>
+        const contactForm = document.getElementById("contact-form");
+        const thankYouBox = document.getElementById("thank-you-box");
+        const formError = document.getElementById("form-error");
+
+        const sendStatusTexts = {
+            nl: {
+                sending: "Bezig met verzenden...",
+                btn: "Verstuur Aanvraag",
+                error: "Er is iets misgegaan bij het verzenden. Probeer het opnieuw of stuur een bericht via WhatsApp."
+            },
+            en: {
+                sending: "Sending...",
+                btn: "Submit Request",
+                error: "Something went wrong while sending. Please try again or message us on WhatsApp."
+            },
+            tr: {
+                sending: "Gönderiliyor...",
+                btn: "Teklif İste",
+                error: "Gönderim sırasında bir sorun oluştu. Lütfen tekrar deneyin veya WhatsApp üzerinden yazın."
+            }
+        };
+
+        function resetContactView() {
+            if (thankYouBox && contactForm) {
+                thankYouBox.classList.add("hidden");
+                contactForm.classList.remove("hidden");
+                contactForm.reset();
+            }
+        }
+
+        if (contactForm) {
+            contactForm.addEventListener("submit", async function (event) {
+                event.preventDefault();
+                const currentLang = document.documentElement.lang || "nl";
+                const texts = sendStatusTexts[currentLang] || sendStatusTexts.nl;
+                const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+                if (formError) formError.classList.add("hidden");
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = texts.sending;
+                }
+
+                try {
+                    const formData = new FormData(contactForm);
+                    const encodedData = new URLSearchParams(formData).toString();
+
+                    const response = await fetch("/", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                        body: encodedData
+                    });
+
+                    if (response.ok) {
+                        contactForm.reset();
+                        contactForm.classList.add("hidden");
+                        if (thankYouBox) thankYouBox.classList.remove("hidden");
+                    } else {
+                        throw new Error("Form submission failed");
+                    }
+                } catch (err) {
+                    if (formError) {
+                        formError.textContent = texts.error;
+                        formError.classList.remove("hidden");
+                    }
+                } finally {
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = texts.btn;
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
